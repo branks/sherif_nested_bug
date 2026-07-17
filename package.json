@@ -1,0 +1,8 @@
+{
+  "name": "sherif-bug-repro",
+  "private": true,
+  "packageManager": "pnpm@11.2.2",
+  "scripts": {
+    "check": "pnpx sherif -r empty-dependencies -r packages-without-package-json"
+  }
+}
