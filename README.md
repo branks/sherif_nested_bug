@@ -52,6 +52,12 @@ Sherif only scans shallow packages:
 pnpm dlx sherif@latest -r empty-dependencies -r packages-without-package-json
 ```
 
+OR
+
+```bash
+pnpm check
+```
+
 **Expected:** 4 `unordered-dependencies` errors (one per package)
 **Actual:** Only finds packages at depth 2, misses deeper packages
 
